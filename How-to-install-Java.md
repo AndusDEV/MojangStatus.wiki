@@ -20,3 +20,18 @@
       When you install one of those try again the `java -version` command
 
       The output should look like [that one](#if-you-have-java-you-will-see-message-like-this) above
+
+# On Windows:
+  - Open cmd:
+  <img src="https://raw.githubusercontent.com/AndusDEV/MojangStatus/main/images-wiki/cmd.png" width="100" heigth="100">
+
+  - Check if you have Java with command:
+    `java -version`
+    ### If you have Java you will see message like this (It's really old Java I know):
+
+      > java version 1.8.0_261\
+        Java(TM) SE Runtime Environment (build 1.8.0_261-b12)\
+        Java HotSpot(TM) Client VM (build 25.261-b12, mixed mode)
+    ### Else if you don't have Java installed Windows will tell you that this command don't exist
+
+    You can install Java from it's [Official Website](https://www.java.com/en/download/)
